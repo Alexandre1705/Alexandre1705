@@ -1,0 +1,51 @@
+CTRL + ALT
+
+objetivo:
+
+Criar uma API RestFull para controle de produtos
+
+Modelo(todo o modelo do meu negócio): id criado pela aplicação
+  Produto: id, nome, quantidade, valor, observacao
+
+Controller: Recebe todas as requisições  
+
+Serviços aonde os controladores iram se comunicar
+
+Repository aonde os serviços iram se comunicar
+
+passos:
+1 - modelo (criar o nosso modelo Getters e Setters)
+2 - repository - Produto(persistência de Dados - Banco)
+    ObterTodos, obterPorId, adic  ionar, atualizar, deletar  
+3 - Services 
+4 - controller   
+
+controller (comunica aos serviços)
+servicos  (regra de negócio)
+
+
+Criar um tratamento de erro
+1 - na pasta model
+Criar a pasta exception arquivo = ResourceNotFoundException.java
+2 - atributos(variáveis) - Criar a pasta = erro + arquivo ErrorMessage.java com as variáveis
+3 - Criar no projeto a pasta handler (manipuladores de exceção), que vai ficar ouvindo todo o erro que aparecer na aplicação
+Manipulador de Exceção Rest
+
+
+Se precisar criar um outro exception:
+1 - É preciso criar um novo handler
+
+A passegem do fluxo lógico para mensagem de Error
+1 - model + exception + ResourceNotFoundException
+
+
+API - COnectada com o Banco de Dados
+
+Como conectar a aplicação ao Banco Dados Postgres
+
+No pom precisa ter esse dependencia
+<dependency>
+    <groupId>org.postgresql</groupId>
+    <artifactId>postgresql</artifactId>
+    <scope>runtime</scope>
+</dependency>
